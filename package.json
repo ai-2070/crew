@@ -33,7 +33,7 @@
     }
   },
   "devDependencies": {
-    "@ai2070/memex": "^0.13.0",
+    "@ai2070/memex": "^0.15.0",
     "prettier": "^3.8.2",
     "typescript": "^6.0.0",
     "vitest": "^5.0.0",
